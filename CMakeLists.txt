@@ -28,6 +28,10 @@ target_include_directories(iPX4 PUBLIC
     ./
     ${MOOS_DIR}/../../../include/ivp
     $ENV{HOME}/src/mavlink/include/common
+    $ENV{MAVLINK_HOME}/mavlink/include/common
+    $ENV{MAVLINK_HOME}/mavlink/include
+    $ENV{MAVLINK_HOME}/mavlink
+    $ENV{MAVLINK_HOME}
     ${MOOS_INCLUDE_DIRS})
 
 target_link_libraries(iPX4
